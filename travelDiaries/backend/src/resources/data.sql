@@ -1,0 +1,1 @@
+INSERT INTO booking (name, transport_type, date) VALUES ('John Doe', 'Flight', '2025-01-10');

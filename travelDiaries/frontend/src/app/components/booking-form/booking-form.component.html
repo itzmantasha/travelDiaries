@@ -1,0 +1,12 @@
+<form (ngSubmit)="submitForm()"></form>
+    <label for="name">Name:</label>
+    <input id="name" [(ngModel)]="booking.name" name="name" required />
+
+    <label for="transportType">Transport Type:</label>
+    <input id="transportType" [(ngModel)]="booking.transportType" name="transportType" required />
+
+    <label for="date">Date:</label>
+    <input id="date" [(ngModel)]="booking.date" name="date" required type="date" />
+
+    <button type="submit">Book</button>
+</form>

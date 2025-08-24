@@ -1,0 +1,24 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('Build') {
+            steps {
+                sh './jenkins/cicd/build/backend-build.sh'
+                sh './jenkins/cicd/build/frontend-build.sh'
+            }
+        }
+        stage('Test') {
+            steps {
+                sh './jenkins/cicd/test/backend-test.sh'
+                sh './jenkins/cicd/test/frontend-test.sh'
+            }
+        }
+        stage('Deploy') {
+            steps {
+                sh './jenkins/cicd/deploy/backend-deploy.sh'
+                sh './jenkins/cicd/deploy/frontend-deploy.sh'
+            }
+        }
+    }
+}
